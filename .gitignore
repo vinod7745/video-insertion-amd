@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# envs
+.env
+.venv/
+rocm-venv/
+
+# large data/model artifacts
+data/
+models/
+outputs/
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
+
+# HF/cache
+.cache/
+huggingface/
