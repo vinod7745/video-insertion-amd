@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "coordinate_space": "normalized",
+  "frames": [
+    {
+      "frame_index": 0,
+      "center_x": 0.82,
+      "center_y": 0.31,
+      "width": 0.105,
+      "height": 0.09,
+      "rotation_deg": 0,
+      "visible": true
+    },
+    {
+      "frame_index": 31,
+      "center_x": 0.82,
+      "center_y": 0.31,
+      "width": 0.105,
+      "height": 0.09,
+      "rotation_deg": 0,
+      "visible": true
+    }
+  ]
+}

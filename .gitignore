@@ -23,7 +23,16 @@ outputs/
 *.ckpt
 *.pt
 *.pth
+*.glb
+*.gltf
+*.ply
+*.obj
+*.exr
+*.zip
+*.log
 
 # HF/cache
 .cache/
 huggingface/
+.ruff_cache/
+tmp/

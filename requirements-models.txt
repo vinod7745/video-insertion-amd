@@ -1,0 +1,9 @@
+# Do not add torch here. Keep the working ROCm PyTorch wheel from Radeon Cloud.
+accelerate==1.14.0
+diffusers==0.39.0
+huggingface-hub==1.26.0
+safetensors==0.8.0
+transformers==5.14.1
+trimesh==5.0.0
+# Official Shap-E commit pinned for blind text-to-3D generation.
+shap-e @ git+https://github.com/openai/shap-e.git@50131012ee11c9d2617f3886c10f000d3c7a3b43
